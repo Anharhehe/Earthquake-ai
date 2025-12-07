@@ -1,0 +1,11 @@
+Earthquake Prediction Model Evaluation - random_forest
+Date: 2025-05-11 22:14:18
+
+Metrics:
+Training RMSE: 0.2120
+Testing RMSE: 0.4575
+Training MAE: 0.1119
+Testing MAE: 0.2375
+Training R²: 0.9548
+Testing R²: 0.7946
+Training Time: 2.81 seconds

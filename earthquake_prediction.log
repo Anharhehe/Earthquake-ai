@@ -1,0 +1,100 @@
+2025-05-07 15:46:23,478 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-07 16:02:54,066 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:03:53,806 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:16:10,857 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-07 16:44:37,174 - earthquake_prediction - INFO - Loaded model from models/saved_model/random_forest_model.pkl
+2025-05-07 16:44:37,221 - earthquake_prediction - INFO - Loaded dataset from data/processed/processed_earthquake_data.csv: 1000 rows, 113 columns
+2025-05-07 16:44:37,262 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 16:44:38,343 - earthquake_prediction - INFO - Logged metrics to results\random_evaluation_metrics.txt
+2025-05-07 16:49:42,686 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:50:41,585 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:50:41,601 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- alert
+- continent
+- country
+- day
+- hour
+- ...
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 16:51:31,288 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-07 16:51:31,317 - earthquake_prediction - INFO - Loaded dataset from data/processed\processed_earthquake_data.csv: 1000 rows, 113 columns
+2025-05-07 16:51:31,335 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 16:51:32,577 - earthquake_prediction - INFO - Logged metrics to results\random_evaluation_metrics.txt
+2025-05-07 16:51:46,000 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:51:46,009 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- alert
+- continent
+- country
+- day
+- hour
+- ...
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 16:52:58,153 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-07 16:52:58,185 - earthquake_prediction - INFO - Loaded dataset from data/processed\processed_earthquake_data.csv: 1000 rows, 113 columns
+2025-05-07 16:52:58,202 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 16:52:59,212 - earthquake_prediction - INFO - Logged metrics to results\random_evaluation_metrics.txt
+2025-05-07 16:53:08,777 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 16:53:08,788 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- alert
+- continent
+- country
+- day
+- hour
+- ...
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 19:48:05,751 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-07 19:48:05,853 - earthquake_prediction - INFO - Loaded dataset from data/processed\processed_earthquake_data.csv: 1000 rows, 113 columns
+2025-05-07 19:48:05,896 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-07 19:48:06,646 - earthquake_prediction - INFO - Logged metrics to results\random_evaluation_metrics.txt
+2025-05-07 19:50:02,899 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-07 19:50:02,932 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- alert
+- continent
+- country
+- day
+- hour
+- ...
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-11 22:14:18,701 - earthquake_prediction - INFO - Loaded model from models\saved_model\random_forest_model.pkl
+2025-05-11 22:14:18,739 - earthquake_prediction - INFO - Loaded dataset from data/processed\processed_earthquake_data.csv: 1000 rows, 113 columns
+2025-05-11 22:14:18,760 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
+2025-05-11 22:14:19,373 - earthquake_prediction - INFO - Logged metrics to results\random_evaluation_metrics.txt
+2025-05-11 22:16:00,971 - earthquake_prediction - INFO - Loaded model from models/saved_model\random_forest_model.pkl
+2025-05-11 22:16:00,980 - earthquake_prediction - WARNING - Error during scaling: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- alert
+- continent
+- country
+- day
+- hour
+- ...
+Feature names seen at fit time, yet now missing:
+- magnitude
+. Proceeding with unscaled features.
